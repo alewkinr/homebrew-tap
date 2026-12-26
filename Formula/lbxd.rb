@@ -4,8 +4,8 @@ class Lbxd < Formula
 
   desc "Unofficial, agent-oriented Letterboxd CLI with JSON output"
   homepage "https://github.com/alewkinr/lbxd"
-  url "https://files.pythonhosted.org/packages/f8/32/985d46a694145d3a2c559eec5bb73d9545071084add1161f57c076f40f8e/lbxd-0.1.0.tar.gz"
-  sha256 "b165946abd3554a3a13a761dff5b8eda51a2620d51f4949faf667879b5e5660b"
+  url "https://files.pythonhosted.org/packages/51/13/a1e922794a6237fc814bed4ae385d5276d44abdc745bb5f20fb2d80ca28c/lbxd-0.1.1.tar.gz"
+  sha256 "5bc43bd8aa2c2a03c7dcb81989f19ff92739602a488214b3889e0c8d913d02ff"
   license "MIT"
 
   depends_on "certifi"
